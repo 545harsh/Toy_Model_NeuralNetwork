@@ -109,7 +109,7 @@ No PyTorch, TensorFlow, or other deep learning frameworks are used.
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/toy-neural-network.git
+git clone https://github.com/545harsh/toy-neural-network.git
 ```
 
 2. Navigate to the project directory:
